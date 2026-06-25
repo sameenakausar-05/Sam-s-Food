@@ -60,22 +60,6 @@ You only need a modern web browser such as:
 - Microsoft Edge
 - Safari
 
-### Installation
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/your-username/sams-food.git
-```
-
-2. Navigate to the project folder:
-
-```bash
-cd sams-food
-```
-
-3. Open `index.html` in your browser.
-
 ---
 
 ## 🎯 Project Objectives
